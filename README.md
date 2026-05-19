@@ -1,6 +1,6 @@
  <img src="images/cover.png" alt="cover" style="zoom: 33%;" />
 
-# 基于 OpenHarmony 的本地音乐播放器（ArkTS + AVPlayer）—比赛方向：OS应用开发赛道/开发应用程序
+# 基于 HarmonyOS 的本地音乐播放器（ArkTS + AVPlayer）—比赛方向：OS应用开发赛道/开发应用程序
 
 [toc]
 
@@ -21,7 +21,7 @@
 
 ## 项目概述
 
-**操作系统：**OpenHarmony（Stage 模型）
+**操作系统：**HarmonyOS
 
 **应用开发语言：**ArkTS
 
