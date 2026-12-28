@@ -10,11 +10,23 @@ export class LyricManager {
     this.context = ctx
   }
 
-  private getBaseDir(): string {
+  private getBaseDirPath(): string {
     if (!this.context) {
       throw new Error("LyricManager: Context not initialized. Call setContext first.");
     }
-    const dir = `${this.context.filesDir}/lyrics`;
+    return `${this.context.filesDir}/lyrics`;
+  }
+
+  async getLyricImportPath(songId: string): Promise<string> {
+    const dir: string = this.getBaseDirPath();
+    if (!(await fs.access(dir))) {
+      await fs.mkdir(dir);
+    }
+    return `${dir}/${songId}.lrc`;
+  }
+
+  private getBaseDir(): string {
+    const dir: string = this.getBaseDirPath();
     if (!fs.accessSync(dir)) {
       fs.mkdirSync(dir);
     }
